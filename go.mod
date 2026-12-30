@@ -6,7 +6,7 @@ require (
 	github.com/go-openapi/strfmt v0.29.0
 	github.com/jackc/pgx/v5 v5.13.0
 	github.com/prometheus/alertmanager v0.35.1
-	github.com/prometheus/common v0.74.0
+	github.com/prometheus/common v0.75.0
 	go.yaml.in/yaml/v3 v3.0.6
 )
 
